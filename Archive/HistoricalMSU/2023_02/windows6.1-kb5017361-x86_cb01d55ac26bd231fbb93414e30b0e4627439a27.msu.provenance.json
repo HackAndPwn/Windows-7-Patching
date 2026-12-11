@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5017361",
+  "architecture": "x86",
+  "id": "46deb09d-235f-44ce-bca4-2edffc1cc4fb",
+  "title": "2023-02 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB5017361)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2022/09/windows6.1-kb5017361-x86_cb01d55ac26bd231fbb93414e30b0e4627439a27.msu",
+  "fileName": "windows6.1-kb5017361-x86_cb01d55ac26bd231fbb93414e30b0e4627439a27.msu",
+  "expectedSha1": "cb01d55ac26bd231fbb93414e30b0e4627439a27",
+  "catalogSha256": "",
+  "expectedBytes": 267945411,
+  "archivePath": "Archive/HistoricalMSU/2023_02/windows6.1-kb5017361-x86_cb01d55ac26bd231fbb93414e30b0e4627439a27.msu",
+  "sha256": "154d8c80030f8a42682d0f569d67951ad63b180433e9bc2d562a4ab64b925e01",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

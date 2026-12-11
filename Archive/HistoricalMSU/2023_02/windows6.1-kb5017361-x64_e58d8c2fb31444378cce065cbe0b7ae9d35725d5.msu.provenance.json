@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5017361",
+  "architecture": "x64",
+  "id": "15a51b22-a428-4a1b-a2b4-ae1f0ea7c622",
+  "title": "2023-02 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5017361)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2022/09/windows6.1-kb5017361-x64_e58d8c2fb31444378cce065cbe0b7ae9d35725d5.msu",
+  "fileName": "windows6.1-kb5017361-x64_e58d8c2fb31444378cce065cbe0b7ae9d35725d5.msu",
+  "expectedSha1": "e58d8c2fb31444378cce065cbe0b7ae9d35725d5",
+  "catalogSha256": "",
+  "expectedBytes": 398513750,
+  "archivePath": "Archive/HistoricalMSU/2023_02/windows6.1-kb5017361-x64_e58d8c2fb31444378cce065cbe0b7ae9d35725d5.msu",
+  "sha256": "8b8cbbdb16ebc12b25dc10534e4073a754dd3192f152b12301252c6cda9c1dac",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
