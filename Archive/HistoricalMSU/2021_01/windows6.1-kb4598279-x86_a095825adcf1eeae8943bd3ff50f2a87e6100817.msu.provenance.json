@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB4598279",
+  "architecture": "x86",
+  "id": "dd75cd0b-9ebe-426c-a05f-30d72ca4d0b4",
+  "title": "2021-01 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB4598279)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2021/01/windows6.1-kb4598279-x86_a095825adcf1eeae8943bd3ff50f2a87e6100817.msu",
+  "fileName": "windows6.1-kb4598279-x86_a095825adcf1eeae8943bd3ff50f2a87e6100817.msu",
+  "expectedSha1": "a095825adcf1eeae8943bd3ff50f2a87e6100817",
+  "catalogSha256": "",
+  "expectedBytes": 246861577,
+  "archivePath": "Archive/HistoricalMSU/2021_01/windows6.1-kb4598279-x86_a095825adcf1eeae8943bd3ff50f2a87e6100817.msu",
+  "sha256": "65cd3ad9b3a01c43c11dccbdddf244e1080e5bab46d561717803aece53b84df3",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

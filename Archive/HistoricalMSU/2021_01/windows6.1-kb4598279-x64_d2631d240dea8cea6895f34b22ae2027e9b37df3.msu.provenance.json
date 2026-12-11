@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB4598279",
+  "architecture": "x64",
+  "id": "fd4abe88-959e-4a6b-b069-b5d281698bb5",
+  "title": "2021-01 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB4598279)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2021/01/windows6.1-kb4598279-x64_d2631d240dea8cea6895f34b22ae2027e9b37df3.msu",
+  "fileName": "windows6.1-kb4598279-x64_d2631d240dea8cea6895f34b22ae2027e9b37df3.msu",
+  "expectedSha1": "d2631d240dea8cea6895f34b22ae2027e9b37df3",
+  "catalogSha256": "",
+  "expectedBytes": 372554983,
+  "archivePath": "Archive/HistoricalMSU/2021_01/windows6.1-kb4598279-x64_d2631d240dea8cea6895f34b22ae2027e9b37df3.msu",
+  "sha256": "b5485918e8404b920f9542015f8a426b6962a217f44323a7f7ed7a188a5d609b",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

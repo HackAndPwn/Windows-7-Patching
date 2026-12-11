@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB4592471",
+  "architecture": "x86",
+  "id": "51500653-2f8a-41e7-8eac-5319eba49fdb",
+  "title": "2020-12 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB4592471)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2020/12/windows6.1-kb4592471-x86_af268f20a96d619b9b6876903fe774179228c767.msu",
+  "fileName": "windows6.1-kb4592471-x86_af268f20a96d619b9b6876903fe774179228c767.msu",
+  "expectedSha1": "af268f20a96d619b9b6876903fe774179228c767",
+  "catalogSha256": "",
+  "expectedBytes": 246788879,
+  "archivePath": "Archive/HistoricalMSU/2020_12/windows6.1-kb4592471-x86_af268f20a96d619b9b6876903fe774179228c767.msu",
+  "sha256": "4caca8eba53bd4f721697c3fe0c35da8dc4a7b90293ddb6268c2e99f4466c0a7",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
