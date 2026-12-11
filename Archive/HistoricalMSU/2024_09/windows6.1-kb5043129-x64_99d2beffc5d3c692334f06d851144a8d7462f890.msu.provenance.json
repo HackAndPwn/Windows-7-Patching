@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5043129",
+  "architecture": "x64",
+  "id": "e33e803f-1b25-4ead-9555-11b1c2520c78",
+  "title": "2024-09 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5043129)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2024/09/windows6.1-kb5043129-x64_99d2beffc5d3c692334f06d851144a8d7462f890.msu",
+  "fileName": "windows6.1-kb5043129-x64_99d2beffc5d3c692334f06d851144a8d7462f890.msu",
+  "expectedSha1": "99d2beffc5d3c692334f06d851144a8d7462f890",
+  "catalogSha256": "",
+  "expectedBytes": 429604228,
+  "archivePath": "Archive/HistoricalMSU/2024_09/windows6.1-kb5043129-x64_99d2beffc5d3c692334f06d851144a8d7462f890.msu",
+  "sha256": "42e07d25e9621a08d5abcb89dbc8c853fadffb2fcf3b2c34d25688718e5bbba1",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

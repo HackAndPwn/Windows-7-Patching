@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5041838",
+  "architecture": "x86",
+  "id": "6ebbd405-a716-4fa3-a532-1facf4a230f8",
+  "title": "2024-08 Security Monthly Quality Rollup for Windows Embedded Standard 7 for x86-based Systems (KB5041838)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2024/08/windows6.1-kb5041838-x86_605ebbeb6cbd9e7912224a18b17e629617f16307.msu",
+  "fileName": "windows6.1-kb5041838-x86_605ebbeb6cbd9e7912224a18b17e629617f16307.msu",
+  "expectedSha1": "605ebbeb6cbd9e7912224a18b17e629617f16307",
+  "catalogSha256": "",
+  "expectedBytes": 280795837,
+  "archivePath": "Archive/HistoricalMSU/2024_08/windows6.1-kb5041838-x86_605ebbeb6cbd9e7912224a18b17e629617f16307.msu",
+  "sha256": "114fe2f3c11c85275ae175e5b669c1d9782df24feeec346708bb136c18d6419b",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
