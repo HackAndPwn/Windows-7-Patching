@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5014012",
+  "architecture": "x64",
+  "id": "f6dd07e2-b97b-4b5e-9128-cf0b7a907e15",
+  "title": "2022-05 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5014012)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2022/05/windows6.1-kb5014012-x64_1a6f26c6d4e17cd1b9f46d6c3dc024a876514c58.msu",
+  "fileName": "windows6.1-kb5014012-x64_1a6f26c6d4e17cd1b9f46d6c3dc024a876514c58.msu",
+  "expectedSha1": "1a6f26c6d4e17cd1b9f46d6c3dc024a876514c58",
+  "catalogSha256": "",
+  "expectedBytes": 394777412,
+  "archivePath": "Archive/HistoricalMSU/2022_05/windows6.1-kb5014012-x64_1a6f26c6d4e17cd1b9f46d6c3dc024a876514c58.msu",
+  "sha256": "e48a30e43c56739dcc9cf29373deaeb5afd23c30f98dcf867b895dbc3ed7e202",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
