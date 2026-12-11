@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5023769",
+  "architecture": "x86",
+  "id": "51a46ad8-58a9-4922-8e33-8351a05c6bf8",
+  "title": "2023-03 Security Monthly Quality Rollup for Windows Embedded Standard 7 for x86-based Systems (KB5023769)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2023/03/windows6.1-kb5023769-x86_df4ec801849beb039a39be23964530d917ba9634.msu",
+  "fileName": "windows6.1-kb5023769-x86_df4ec801849beb039a39be23964530d917ba9634.msu",
+  "expectedSha1": "df4ec801849beb039a39be23964530d917ba9634",
+  "catalogSha256": "",
+  "expectedBytes": 269366868,
+  "archivePath": "Archive/HistoricalMSU/2023_03/windows6.1-kb5023769-x86_df4ec801849beb039a39be23964530d917ba9634.msu",
+  "sha256": "045b0090f0fecfbe281f60c839deffd0dec27a71cfa1af9bbec9f6d18b4e4411",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5022872",
+  "architecture": "x64",
+  "id": "337f6cb8-968a-4566-8f62-ded318276fbb",
+  "title": "2023-02 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5022872)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2023/02/windows6.1-kb5022872-x64_c0a9d8d58df541ddcf1747a2a6a9bfb1f8343e31.msu",
+  "fileName": "windows6.1-kb5022872-x64_c0a9d8d58df541ddcf1747a2a6a9bfb1f8343e31.msu",
+  "expectedSha1": "c0a9d8d58df541ddcf1747a2a6a9bfb1f8343e31",
+  "catalogSha256": "",
+  "expectedBytes": 400576747,
+  "archivePath": "Archive/HistoricalMSU/2023_02/windows6.1-kb5022872-x64_c0a9d8d58df541ddcf1747a2a6a9bfb1f8343e31.msu",
+  "sha256": "43955f6213011c4914df8c207058d51f766e9d2fa0a4a72a9c64734a39e5599d",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
