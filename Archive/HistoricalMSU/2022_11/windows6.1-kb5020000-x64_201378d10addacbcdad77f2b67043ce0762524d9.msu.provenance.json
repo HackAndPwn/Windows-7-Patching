@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5020000",
+  "architecture": "x64",
+  "id": "e4142d42-a190-4fc8-a495-b125a70cb454",
+  "title": "2022-11 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5020000)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2022/11/windows6.1-kb5020000-x64_201378d10addacbcdad77f2b67043ce0762524d9.msu",
+  "fileName": "windows6.1-kb5020000-x64_201378d10addacbcdad77f2b67043ce0762524d9.msu",
+  "expectedSha1": "201378d10addacbcdad77f2b67043ce0762524d9",
+  "catalogSha256": "",
+  "expectedBytes": 399734666,
+  "archivePath": "Archive/HistoricalMSU/2022_11/windows6.1-kb5020000-x64_201378d10addacbcdad77f2b67043ce0762524d9.msu",
+  "sha256": "b592f27347a847e59d7e113e563e72c95a31a506df928d1c6430c11329d747ae",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5018454",
+  "architecture": "x86",
+  "id": "36b26556-838d-43c8-bbd7-230f831856c0",
+  "title": "2022-10 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB5018454)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2022/10/windows6.1-kb5018454-x86_9ac27943e291a7d7afdb2a955ed3d7ee40cb2250.msu",
+  "fileName": "windows6.1-kb5018454-x86_9ac27943e291a7d7afdb2a955ed3d7ee40cb2250.msu",
+  "expectedSha1": "9ac27943e291a7d7afdb2a955ed3d7ee40cb2250",
+  "catalogSha256": "",
+  "expectedBytes": 268120432,
+  "archivePath": "Archive/HistoricalMSU/2022_10/windows6.1-kb5018454-x86_9ac27943e291a7d7afdb2a955ed3d7ee40cb2250.msu",
+  "sha256": "fdd786b3baee4843d263b2ba28a41abc4b042726f05af355ccf0ff9aacf502be",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

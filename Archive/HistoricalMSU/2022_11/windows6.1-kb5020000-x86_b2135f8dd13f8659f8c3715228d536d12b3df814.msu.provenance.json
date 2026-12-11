@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5020000",
+  "architecture": "x86",
+  "id": "c6cdb9f0-aef9-4a89-8f2a-b25e69b579d9",
+  "title": "2022-11 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB5020000)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2022/11/windows6.1-kb5020000-x86_b2135f8dd13f8659f8c3715228d536d12b3df814.msu",
+  "fileName": "windows6.1-kb5020000-x86_b2135f8dd13f8659f8c3715228d536d12b3df814.msu",
+  "expectedSha1": "b2135f8dd13f8659f8c3715228d536d12b3df814",
+  "catalogSha256": "",
+  "expectedBytes": 268422398,
+  "archivePath": "Archive/HistoricalMSU/2022_11/windows6.1-kb5020000-x86_b2135f8dd13f8659f8c3715228d536d12b3df814.msu",
+  "sha256": "bbadc8d9939ef9614cff2797646dc9fc84ac8c33ad261638540f52eb26115557",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

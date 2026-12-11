@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5018454",
+  "architecture": "x64",
+  "id": "b93751a3-5041-4fb2-8558-8dc2b7199f50",
+  "title": "2022-10 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5018454)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2022/10/windows6.1-kb5018454-x64_7c8d7248b8cecdeece39b6b986ea30894c5a222a.msu",
+  "fileName": "windows6.1-kb5018454-x64_7c8d7248b8cecdeece39b6b986ea30894c5a222a.msu",
+  "expectedSha1": "7c8d7248b8cecdeece39b6b986ea30894c5a222a",
+  "catalogSha256": "",
+  "expectedBytes": 399335181,
+  "archivePath": "Archive/HistoricalMSU/2022_10/windows6.1-kb5018454-x64_7c8d7248b8cecdeece39b6b986ea30894c5a222a.msu",
+  "sha256": "1f5acb198cdb2e071ad8ff1bb3f6919dde52a4d3111b7f9359e4ff22bfcc5726",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
