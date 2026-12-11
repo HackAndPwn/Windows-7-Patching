@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB4601347",
+  "architecture": "x86",
+  "id": "42600397-ae3d-4a36-819d-79d167c1bd7d",
+  "title": "2021-02 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB4601347)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2021/01/windows6.1-kb4601347-x86_53791324ad02cf747e8b8bce9d76d47a84de222f.msu",
+  "fileName": "windows6.1-kb4601347-x86_53791324ad02cf747e8b8bce9d76d47a84de222f.msu",
+  "expectedSha1": "53791324ad02cf747e8b8bce9d76d47a84de222f",
+  "catalogSha256": "",
+  "expectedBytes": 247296619,
+  "archivePath": "Archive/HistoricalMSU/2021_02/windows6.1-kb4601347-x86_53791324ad02cf747e8b8bce9d76d47a84de222f.msu",
+  "sha256": "6aada6211a5c3071b509c2dfd7f30b1e03dcbed6cb087df1a8d218ff3cfc7bd2",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

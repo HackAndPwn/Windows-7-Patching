@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5000841",
+  "architecture": "x86",
+  "id": "9781b998-0d4b-49f5-8fcf-9cd20a163d85",
+  "title": "2021-03 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB5000841)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2021/03/windows6.1-kb5000841-x86_5c5ab2b05cfad0a5c3b2e5059cbccaf4f657bd81.msu",
+  "fileName": "windows6.1-kb5000841-x86_5c5ab2b05cfad0a5c3b2e5059cbccaf4f657bd81.msu",
+  "expectedSha1": "5c5ab2b05cfad0a5c3b2e5059cbccaf4f657bd81",
+  "catalogSha256": "",
+  "expectedBytes": 247341344,
+  "archivePath": "Archive/HistoricalMSU/2021_03/windows6.1-kb5000841-x86_5c5ab2b05cfad0a5c3b2e5059cbccaf4f657bd81.msu",
+  "sha256": "b3b00a02581b9cfab01e310d12343d7193f41ff33d71af2d249c8d078553f600",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

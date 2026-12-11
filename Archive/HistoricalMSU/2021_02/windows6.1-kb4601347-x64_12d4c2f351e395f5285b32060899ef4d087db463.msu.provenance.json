@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB4601347",
+  "architecture": "x64",
+  "id": "2ed7a779-0099-49b4-b137-7b7ed2fbb851",
+  "title": "2021-02 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB4601347)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2021/01/windows6.1-kb4601347-x64_12d4c2f351e395f5285b32060899ef4d087db463.msu",
+  "fileName": "windows6.1-kb4601347-x64_12d4c2f351e395f5285b32060899ef4d087db463.msu",
+  "expectedSha1": "12d4c2f351e395f5285b32060899ef4d087db463",
+  "catalogSha256": "",
+  "expectedBytes": 373198902,
+  "archivePath": "Archive/HistoricalMSU/2021_02/windows6.1-kb4601347-x64_12d4c2f351e395f5285b32060899ef4d087db463.msu",
+  "sha256": "e2cf6dce0caf61df5f2ce40f86681d45f08b239314a6343e4c1f10ddbbb3b83f",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
