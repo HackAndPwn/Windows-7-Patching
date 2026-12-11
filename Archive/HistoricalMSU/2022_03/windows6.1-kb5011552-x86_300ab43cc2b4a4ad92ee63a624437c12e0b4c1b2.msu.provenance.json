@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5011552",
+  "architecture": "x86",
+  "id": "9e617ff4-06ed-4452-b899-c6f47f7f55b7",
+  "title": "2022-03 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB5011552)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2022/03/windows6.1-kb5011552-x86_300ab43cc2b4a4ad92ee63a624437c12e0b4c1b2.msu",
+  "fileName": "windows6.1-kb5011552-x86_300ab43cc2b4a4ad92ee63a624437c12e0b4c1b2.msu",
+  "expectedSha1": "300ab43cc2b4a4ad92ee63a624437c12e0b4c1b2",
+  "catalogSha256": "",
+  "expectedBytes": 263237267,
+  "archivePath": "Archive/HistoricalMSU/2022_03/windows6.1-kb5011552-x86_300ab43cc2b4a4ad92ee63a624437c12e0b4c1b2.msu",
+  "sha256": "c35af28e7c188828c6bf031fb7ff1ce77f26041587639c43e05898b504e532b9",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
