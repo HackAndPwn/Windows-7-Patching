@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5044356",
+  "architecture": "x64",
+  "id": "55d2ac10-196c-49a9-8b38-caed251b398d",
+  "title": "2024-10 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5044356)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2024/09/windows6.1-kb5044356-x64_fabffa8fc02571c314bd28f531cbb7ab1d6c0294.msu",
+  "fileName": "windows6.1-kb5044356-x64_fabffa8fc02571c314bd28f531cbb7ab1d6c0294.msu",
+  "expectedSha1": "fabffa8fc02571c314bd28f531cbb7ab1d6c0294",
+  "catalogSha256": "",
+  "expectedBytes": 430353007,
+  "archivePath": "Archive/HistoricalMSU/2024_10/windows6.1-kb5044356-x64_fabffa8fc02571c314bd28f531cbb7ab1d6c0294.msu",
+  "sha256": "e2cb39fe73013a05a7f750a56c49e4ee16bb0baa76b9e8204b9da5900f17e161",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

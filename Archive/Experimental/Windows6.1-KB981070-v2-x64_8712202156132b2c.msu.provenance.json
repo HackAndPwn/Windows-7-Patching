@@ -1,0 +1,17 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB981070",
+  "architecture": "x64",
+  "id": "preserved-kb981070-v2-x64",
+  "title": "KB981070-v2 x64 - archived experimental candidate, applicability pending",
+  "sourceUrl": "https://web.archive.org/web/20110527093916id_/http://hotfix.chris123nt.com:80/Windows.7/Hotfixes/x64/Windows6.1-KB981070-v2-x64.msu",
+  "fileName": "Windows6.1-KB981070-v2-x64_8712202156132b2c.msu",
+  "expectedBytes": 777305,
+  "expectedSha1": "633a8c6cc61364b6df8cd8ea6e062e6281ff4316",
+  "expectedSha256": "8712202156132b2c5493652a5225e0c8aabdfcf6d3e012d3dbe13bdc0a0ded0f",
+  "archivePath": "Archive/Experimental/Windows6.1-KB981070-v2-x64_8712202156132b2c.msu",
+  "applicability": "Confirmed-required claim withdrawn; native component/branch applicability remains pending.",
+  "sha256": "8712202156132b2c5493652a5225e0c8aabdfcf6d3e012d3dbe13bdc0a0ded0f",
+  "catalogDigestVerified": false,
+  "verification": "Preserved source SHA256 matched; historical acquisition provenance retained. Experimental applicability remains unverified."
+}
