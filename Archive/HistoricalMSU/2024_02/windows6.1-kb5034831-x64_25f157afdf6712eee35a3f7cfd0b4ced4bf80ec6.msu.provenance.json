@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5034831",
+  "architecture": "x64",
+  "id": "6d99c059-f51e-4659-b8aa-54dcfab22ae1",
+  "title": "2024-02 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5034831)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2024/02/windows6.1-kb5034831-x64_25f157afdf6712eee35a3f7cfd0b4ced4bf80ec6.msu",
+  "fileName": "windows6.1-kb5034831-x64_25f157afdf6712eee35a3f7cfd0b4ced4bf80ec6.msu",
+  "expectedSha1": "25f157afdf6712eee35a3f7cfd0b4ced4bf80ec6",
+  "catalogSha256": "",
+  "expectedBytes": 420495124,
+  "archivePath": "Archive/HistoricalMSU/2024_02/windows6.1-kb5034831-x64_25f157afdf6712eee35a3f7cfd0b4ced4bf80ec6.msu",
+  "sha256": "0c7a4b9078b4fcbd4aa3a9ed31d2920ec5efc6a73983b070c098e9337fe4514c",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
