@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5003667",
+  "architecture": "x64",
+  "id": "43974802-7a3f-496f-a0d3-f9025ca83463",
+  "title": "2021-06 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5003667)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2021/06/windows6.1-kb5003667-x64_aa28d16a485d5499f51ba45570642e5eee71b826.msu",
+  "fileName": "windows6.1-kb5003667-x64_aa28d16a485d5499f51ba45570642e5eee71b826.msu",
+  "expectedSha1": "aa28d16a485d5499f51ba45570642e5eee71b826",
+  "catalogSha256": "",
+  "expectedBytes": 374540693,
+  "archivePath": "Archive/HistoricalMSU/2021_06/windows6.1-kb5003667-x64_aa28d16a485d5499f51ba45570642e5eee71b826.msu",
+  "sha256": "e23fadd6cb69c2d3306f0f4e9d981d672ee3ff9de75f80bce0998c1088c91715",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
