@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5050049",
+  "architecture": "x64",
+  "id": "b408d923-9885-4878-b46d-b55e5d0e215d",
+  "title": "2025-01 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5050049)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2025/01/windows6.1-kb5050049-x64_fe8c03f11116a09cea40aa9737071e456965c6e7.msu",
+  "fileName": "windows6.1-kb5050049-x64_fe8c03f11116a09cea40aa9737071e456965c6e7.msu",
+  "expectedSha1": "fe8c03f11116a09cea40aa9737071e456965c6e7",
+  "catalogSha256": "",
+  "expectedBytes": 432072928,
+  "archivePath": "Archive/HistoricalMSU/2025_01/windows6.1-kb5050049-x64_fe8c03f11116a09cea40aa9737071e456965c6e7.msu",
+  "sha256": "2ca1125e4fa3e4d06929a09a2afc2fc9ff1d644a5b31ae53ef1957e29e2736ba",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

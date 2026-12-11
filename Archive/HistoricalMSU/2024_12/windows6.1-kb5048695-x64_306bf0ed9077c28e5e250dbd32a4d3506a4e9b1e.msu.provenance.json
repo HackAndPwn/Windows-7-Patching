@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5048695",
+  "architecture": "x64",
+  "id": "794fa2dc-69e6-45cc-a4d7-8d9d25f9278a",
+  "title": "2024-12 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5048695)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2024/12/windows6.1-kb5048695-x64_306bf0ed9077c28e5e250dbd32a4d3506a4e9b1e.msu",
+  "fileName": "windows6.1-kb5048695-x64_306bf0ed9077c28e5e250dbd32a4d3506a4e9b1e.msu",
+  "expectedSha1": "306bf0ed9077c28e5e250dbd32a4d3506a4e9b1e",
+  "catalogSha256": "",
+  "expectedBytes": 431242410,
+  "archivePath": "Archive/HistoricalMSU/2024_12/windows6.1-kb5048695-x64_306bf0ed9077c28e5e250dbd32a4d3506a4e9b1e.msu",
+  "sha256": "ccd0f7c96c82ee72b193cb8c83d885b0b3fbc3570194cb2096192ad9abe2892a",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
