@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5021291",
+  "architecture": "x64",
+  "id": "47559534-64cf-4562-8c2a-4004b084b65d",
+  "title": "2022-12 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5021291)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2022/12/windows6.1-kb5021291-x64_ab31f566437872e68de78ed1b1eb67c73791f1a0.msu",
+  "fileName": "windows6.1-kb5021291-x64_ab31f566437872e68de78ed1b1eb67c73791f1a0.msu",
+  "expectedSha1": "ab31f566437872e68de78ed1b1eb67c73791f1a0",
+  "catalogSha256": "",
+  "expectedBytes": 400357558,
+  "archivePath": "Archive/HistoricalMSU/2022_12/windows6.1-kb5021291-x64_ab31f566437872e68de78ed1b1eb67c73791f1a0.msu",
+  "sha256": "9bdaa4b643d68b13afb9c30857cd733097026d34580aaf648959f913ebb4e8e4",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
