@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB4577051",
+  "architecture": "x64",
+  "id": "5ad75d58-5665-46a8-ab47-9cdf44309ada",
+  "title": "2020-09 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB4577051)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2020/09/windows6.1-kb4577051-x64_32dd00ed768fd9ef079335e2bb56101af13447c4.msu",
+  "fileName": "windows6.1-kb4577051-x64_32dd00ed768fd9ef079335e2bb56101af13447c4.msu",
+  "expectedSha1": "32dd00ed768fd9ef079335e2bb56101af13447c4",
+  "catalogSha256": "",
+  "expectedBytes": 366951171,
+  "archivePath": "Archive/HistoricalMSU/2020_09/windows6.1-kb4577051-x64_32dd00ed768fd9ef079335e2bb56101af13447c4.msu",
+  "sha256": "3553e268dc6a1ce36b1f7bc54a4b92c9deda05fab1e43ca7ad84fabeb3671451",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

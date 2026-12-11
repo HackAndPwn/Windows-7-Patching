@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB4570673",
+  "architecture": "x86",
+  "id": "dc82883d-31db-4d0e-afab-7b7953732866",
+  "title": "2020-08 Servicing Stack Update for Windows 7 for x86-based Systems (KB4570673)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2020/07/windows6.1-kb4570673-x86_75fa20dcb4754873dd997bfe22249c73ad1acb16.msu",
+  "fileName": "windows6.1-kb4570673-x86_75fa20dcb4754873dd997bfe22249c73ad1acb16.msu",
+  "expectedSha1": "75fa20dcb4754873dd997bfe22249c73ad1acb16",
+  "catalogSha256": "",
+  "expectedBytes": 4226911,
+  "archivePath": "Archive/HistoricalMSU/2020_08/windows6.1-kb4570673-x86_75fa20dcb4754873dd997bfe22249c73ad1acb16.msu",
+  "sha256": "6bca7ef5490b60b26d3c97da1475eb6ed45a4adcbd203fa167a12acade43c2d6",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
