@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5005088",
+  "architecture": "x64",
+  "id": "aa9292eb-eb56-491e-9cd6-6c1960c3301b",
+  "title": "2021-08 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5005088)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2021/08/windows6.1-kb5005088-x64_f99b02b4eed63d24adbb61f5317fbbd21caa6872.msu",
+  "fileName": "windows6.1-kb5005088-x64_f99b02b4eed63d24adbb61f5317fbbd21caa6872.msu",
+  "expectedSha1": "f99b02b4eed63d24adbb61f5317fbbd21caa6872",
+  "catalogSha256": "",
+  "expectedBytes": 379162419,
+  "archivePath": "Archive/HistoricalMSU/2021_08/windows6.1-kb5005088-x64_f99b02b4eed63d24adbb61f5317fbbd21caa6872.msu",
+  "sha256": "4de5c40e7372fceed7e2925bd9efcd8c863af474bce85d128d03385bf92060d3",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

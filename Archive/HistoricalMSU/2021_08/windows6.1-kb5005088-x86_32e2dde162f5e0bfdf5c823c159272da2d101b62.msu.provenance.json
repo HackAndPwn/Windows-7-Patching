@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5005088",
+  "architecture": "x86",
+  "id": "6d720bd4-7c88-412c-8646-71341c6cd1b8",
+  "title": "2021-08 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB5005088)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2021/08/windows6.1-kb5005088-x86_32e2dde162f5e0bfdf5c823c159272da2d101b62.msu",
+  "fileName": "windows6.1-kb5005088-x86_32e2dde162f5e0bfdf5c823c159272da2d101b62.msu",
+  "expectedSha1": "32e2dde162f5e0bfdf5c823c159272da2d101b62",
+  "catalogSha256": "",
+  "expectedBytes": 252906324,
+  "archivePath": "Archive/HistoricalMSU/2021_08/windows6.1-kb5005088-x86_32e2dde162f5e0bfdf5c823c159272da2d101b62.msu",
+  "sha256": "ecb431f4acba5e4577d57a59f07cff6ad3eefa00663b7067a9e1d1c88b3db866",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
