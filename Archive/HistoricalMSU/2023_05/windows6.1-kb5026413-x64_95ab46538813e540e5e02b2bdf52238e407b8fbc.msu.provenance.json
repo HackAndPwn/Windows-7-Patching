@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5026413",
+  "architecture": "x64",
+  "id": "ba4c47b9-3f98-44df-9a69-d296e6c0daee",
+  "title": "2023-05 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5026413)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2023/05/windows6.1-kb5026413-x64_95ab46538813e540e5e02b2bdf52238e407b8fbc.msu",
+  "fileName": "windows6.1-kb5026413-x64_95ab46538813e540e5e02b2bdf52238e407b8fbc.msu",
+  "expectedSha1": "95ab46538813e540e5e02b2bdf52238e407b8fbc",
+  "catalogSha256": "",
+  "expectedBytes": 401754767,
+  "archivePath": "Archive/HistoricalMSU/2023_05/windows6.1-kb5026413-x64_95ab46538813e540e5e02b2bdf52238e407b8fbc.msu",
+  "sha256": "bd6189e97296ca391e119326854bb1bfc5aa3caacfaab91450cb94baa5f9fe7f",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
