@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB4586827",
+  "architecture": "x64",
+  "id": "07d810d6-b490-4c82-88fd-91292b66314b",
+  "title": "2020-11 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB4586827)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2020/11/windows6.1-kb4586827-x64_e560961572fe8c0ba7533bd1e88e9614d86a966a.msu",
+  "fileName": "windows6.1-kb4586827-x64_e560961572fe8c0ba7533bd1e88e9614d86a966a.msu",
+  "expectedSha1": "e560961572fe8c0ba7533bd1e88e9614d86a966a",
+  "catalogSha256": "",
+  "expectedBytes": 371729085,
+  "archivePath": "Archive/HistoricalMSU/2020_11/windows6.1-kb4586827-x64_e560961572fe8c0ba7533bd1e88e9614d86a966a.msu",
+  "sha256": "bdc4720bc7ab961970f261b987b420d715718f94903ddb59219f77a641148666",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

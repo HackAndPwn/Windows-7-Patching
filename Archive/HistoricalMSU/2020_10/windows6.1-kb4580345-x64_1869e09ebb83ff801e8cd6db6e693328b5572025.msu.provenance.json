@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB4580345",
+  "architecture": "x64",
+  "id": "e24b9ba2-0781-4287-8084-76c72671ba00",
+  "title": "2020-10 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB4580345)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2020/10/windows6.1-kb4580345-x64_1869e09ebb83ff801e8cd6db6e693328b5572025.msu",
+  "fileName": "windows6.1-kb4580345-x64_1869e09ebb83ff801e8cd6db6e693328b5572025.msu",
+  "expectedSha1": "1869e09ebb83ff801e8cd6db6e693328b5572025",
+  "catalogSha256": "",
+  "expectedBytes": 370870275,
+  "archivePath": "Archive/HistoricalMSU/2020_10/windows6.1-kb4580345-x64_1869e09ebb83ff801e8cd6db6e693328b5572025.msu",
+  "sha256": "a5a8bd3e52adb4967579e1510e7214868ec39885f4537ab4e5afcacfb62a00f6",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
