@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5006743",
+  "architecture": "x64",
+  "id": "06224366-f2cc-463e-99a3-0a5876b5a074",
+  "title": "2021-10 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5006743)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2021/10/windows6.1-kb5006743-x64_fb16fb35510d187cd7cf879684d6a125b5e3bb35.msu",
+  "fileName": "windows6.1-kb5006743-x64_fb16fb35510d187cd7cf879684d6a125b5e3bb35.msu",
+  "expectedSha1": "fb16fb35510d187cd7cf879684d6a125b5e3bb35",
+  "catalogSha256": "",
+  "expectedBytes": 381455033,
+  "archivePath": "Archive/HistoricalMSU/2021_10/windows6.1-kb5006743-x64_fb16fb35510d187cd7cf879684d6a125b5e3bb35.msu",
+  "sha256": "f0e57b0c2b92142128e4567bef8c4dacc050522e9c6d88ce743b4841cdafd622",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

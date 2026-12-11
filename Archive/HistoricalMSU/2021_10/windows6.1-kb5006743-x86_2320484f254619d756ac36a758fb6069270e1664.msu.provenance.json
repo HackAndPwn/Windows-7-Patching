@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5006743",
+  "architecture": "x86",
+  "id": "bfec98bb-8f9c-40da-b347-3b909748cfab",
+  "title": "2021-10 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB5006743)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2021/10/windows6.1-kb5006743-x86_2320484f254619d756ac36a758fb6069270e1664.msu",
+  "fileName": "windows6.1-kb5006743-x86_2320484f254619d756ac36a758fb6069270e1664.msu",
+  "expectedSha1": "2320484f254619d756ac36a758fb6069270e1664",
+  "catalogSha256": "",
+  "expectedBytes": 254015080,
+  "archivePath": "Archive/HistoricalMSU/2021_10/windows6.1-kb5006743-x86_2320484f254619d756ac36a758fb6069270e1664.msu",
+  "sha256": "fa6ed9c670d320a1a76305e88e6a0453079bcf5abc06f945d90bf31ba40b5c53",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
