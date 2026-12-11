@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5003233",
+  "architecture": "x86",
+  "id": "6280222c-cce0-4b00-81f7-698ea2b445de",
+  "title": "2021-05 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB5003233)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2021/05/windows6.1-kb5003233-x86_d989ecc9f9e89fd854e739f9ac336c279a498968.msu",
+  "fileName": "windows6.1-kb5003233-x86_d989ecc9f9e89fd854e739f9ac336c279a498968.msu",
+  "expectedSha1": "d989ecc9f9e89fd854e739f9ac336c279a498968",
+  "catalogSha256": "",
+  "expectedBytes": 252183168,
+  "archivePath": "Archive/HistoricalMSU/2021_05/windows6.1-kb5003233-x86_d989ecc9f9e89fd854e739f9ac336c279a498968.msu",
+  "sha256": "919d258a58f72cdff4349b09f6a346e4e7fcaabd594f20b078025cf1aaeebbac",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
