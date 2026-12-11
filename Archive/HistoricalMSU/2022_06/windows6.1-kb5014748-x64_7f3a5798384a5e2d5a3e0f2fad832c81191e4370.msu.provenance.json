@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5014748",
+  "architecture": "x64",
+  "id": "939ee704-77fe-48fc-875a-fe76151bec9b",
+  "title": "2022-06 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5014748)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2022/06/windows6.1-kb5014748-x64_7f3a5798384a5e2d5a3e0f2fad832c81191e4370.msu",
+  "fileName": "windows6.1-kb5014748-x64_7f3a5798384a5e2d5a3e0f2fad832c81191e4370.msu",
+  "expectedSha1": "7f3a5798384a5e2d5a3e0f2fad832c81191e4370",
+  "catalogSha256": "",
+  "expectedBytes": 398985200,
+  "archivePath": "Archive/HistoricalMSU/2022_06/windows6.1-kb5014748-x64_7f3a5798384a5e2d5a3e0f2fad832c81191e4370.msu",
+  "sha256": "ae5343b7b98b6f96ba40a2a8b15953b69db66ee0612fc95807951aeaf50bf5a8",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

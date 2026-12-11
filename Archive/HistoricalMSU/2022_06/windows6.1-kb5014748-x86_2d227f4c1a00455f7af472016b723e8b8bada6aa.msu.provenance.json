@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5014748",
+  "architecture": "x86",
+  "id": "9775f63b-e98c-4aaa-bf67-db33fd496025",
+  "title": "2022-06 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB5014748)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2022/06/windows6.1-kb5014748-x86_2d227f4c1a00455f7af472016b723e8b8bada6aa.msu",
+  "fileName": "windows6.1-kb5014748-x86_2d227f4c1a00455f7af472016b723e8b8bada6aa.msu",
+  "expectedSha1": "2d227f4c1a00455f7af472016b723e8b8bada6aa",
+  "catalogSha256": "",
+  "expectedBytes": 266330355,
+  "archivePath": "Archive/HistoricalMSU/2022_06/windows6.1-kb5014748-x86_2d227f4c1a00455f7af472016b723e8b8bada6aa.msu",
+  "sha256": "f89e0b844da906b92deb343c6d9c20bc354a9e7b65e197989ee62f73d074d2b1",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5015861",
+  "architecture": "x86",
+  "id": "ead700a6-a0f2-48ce-a74f-acd3955880ff",
+  "title": "2022-07 Security Monthly Quality Rollup for Windows 7 for x86-based Systems (KB5015861)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2022/07/windows6.1-kb5015861-x86_cde5eb9002dd25d33359e8dd1c98f7ac67f16ffd.msu",
+  "fileName": "windows6.1-kb5015861-x86_cde5eb9002dd25d33359e8dd1c98f7ac67f16ffd.msu",
+  "expectedSha1": "cde5eb9002dd25d33359e8dd1c98f7ac67f16ffd",
+  "catalogSha256": "",
+  "expectedBytes": 266568622,
+  "archivePath": "Archive/HistoricalMSU/2022_07/windows6.1-kb5015861-x86_cde5eb9002dd25d33359e8dd1c98f7ac67f16ffd.msu",
+  "sha256": "f2ce38a0a97cd6ea8ef09b857b0c24fffd016eeb89e63723ccae94fad2c164fe",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
