@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-7-Patching",
+  "kb": "KB5053620",
+  "architecture": "x64",
+  "id": "70b07cbe-6611-4005-a43f-296d3fc386c7",
+  "title": "2025-03 Security Monthly Quality Rollup for Windows Server 2008 R2 for x64-based Systems (KB5053620)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2025/03/windows6.1-kb5053620-x64_3ab7891e4ba2bf8b523489a5a3e5b1dbf60469b0.msu",
+  "fileName": "windows6.1-kb5053620-x64_3ab7891e4ba2bf8b523489a5a3e5b1dbf60469b0.msu",
+  "expectedSha1": "3ab7891e4ba2bf8b523489a5a3e5b1dbf60469b0",
+  "catalogSha256": "",
+  "expectedBytes": 432458280,
+  "archivePath": "Archive/HistoricalMSU/2025_03/windows6.1-kb5053620-x64_3ab7891e4ba2bf8b523489a5a3e5b1dbf60469b0.msu",
+  "sha256": "32d2b1e4a152e4b9a357b74b93ba449201fbcbfd83fe158a962ef8ee84db1744",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
